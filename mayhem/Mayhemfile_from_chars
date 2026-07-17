@@ -1,0 +1,5 @@
+project: savantenvs/fast_float
+target: from_chars
+cmds:
+  - cmd: /mayhem/from_chars
+    libfuzzer: true
